@@ -1,4 +1,13 @@
-## Hi there 👋
+# Hi there! 👋
+I'm a software developer. 
+
+Facts about me:
+ - I <3 Linux. I use arch btw
+ - I am a web dev. That means I use HTML and CSS a lot. Planning of showing off my projects soon!
+
+Projects I've made:
+ - MerryDesktop: A holiday themed Linux rice. 
+
 
 <!--
 **Its-StarShaper/Its-StarShaper** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
