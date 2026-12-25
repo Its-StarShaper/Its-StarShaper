@@ -7,12 +7,12 @@ Important stuff:
 Fun facts about me:
  - I <3 Linux. I use arch btw (can't resist saying it)
  - I am a web dev. That means I use HTML and CSS a lot. Planning of showing off my projects soon!
- - 
+ - Fish, Quickshell and Hyprland are my life. Not literally, but I always prefer those over alternatives.
+ - I <3 open source. That's why (most) of my projects are open-source.
  - I cannot live without a terminal. I despise GUIs and prefer TUIs. CLIs--ehhh, guess they're fine.
 
 Projects I've made:
  - MerryDesktop: A holiday themed Linux rice. 
-
 
 <!--
 **Its-StarShaper/Its-StarShaper** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
