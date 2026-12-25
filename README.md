@@ -1,5 +1,5 @@
 # Hi there! 👋
-I'm a software developer and (tech YouTuber)[https://youtube.com/@Its_StarShaper]. 
+I'm a software developer and [tech YouTuber](https://youtube.com/@Its_StarShaper). 
 
 Important stuff:
  - Pronoun: she/her/hers
