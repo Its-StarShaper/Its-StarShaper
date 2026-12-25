@@ -1,9 +1,14 @@
 # Hi there! 👋
-I'm a software developer. 
+I'm a software developer and (tech YouTuber)[https://youtube.com/@Its_StarShaper]. 
 
-Facts about me:
- - I <3 Linux. I use arch btw
+Important stuff:
+ - Pronoun: she/her/hers
+
+Fun facts about me:
+ - I <3 Linux. I use arch btw (can't resist saying it)
  - I am a web dev. That means I use HTML and CSS a lot. Planning of showing off my projects soon!
+ - 
+ - I cannot live without a terminal. I despise GUIs and prefer TUIs. CLIs--ehhh, guess they're fine.
 
 Projects I've made:
  - MerryDesktop: A holiday themed Linux rice. 
